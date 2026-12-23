@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "ZA",
+  "name": "South Africa"
+ },
+ "at": "2026-12-23T17:23:24Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 10608,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 9624,
+   "bytes": 899738,
+   "south": -46.8764,
+   "north": -25.7125
+  },
+  {
+   "file": "transport/stops/part-0002.json",
+   "count": 984,
+   "bytes": 84006,
+   "south": -25.7126,
+   "north": -22.2356
+  }
+ ],
+ "bytes": 983744,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 369,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 369,
+    "bytes": 152102
+   }
+  ],
+  "bytes": 152102,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

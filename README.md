@@ -4,8 +4,9 @@ The named places and the cities of **South Africa** (ZA), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 324,791 places in 25 part(s) of this repository
-- 9,713 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 325,295 places in 25 part(s) of this repository
+- 9,721 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 10,608 transport stops and 369 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **38 cities**, **732 towns** and 8,943 smaller settlements, 9,713 rows in all:
+The cities and towns this repository names — **38 cities**, **733 towns** and 8,950 smaller settlements, 9,721 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -23,17 +24,17 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Botshabelo | city | -29.2324 | 26.7333 |
 | Cape Town | city | -33.9288 | 18.4172 |
 | Durban | city | -29.8618 | 31.0099 |
-| eMalahleni | city | -25.8762 | 29.2100 |
+| eMalahleni (Witbank) | city | -25.8762 | 29.2100 |
 | George | city | -33.9597 | 22.4587 |
-| Gqeberha | city | -33.9619 | 25.6187 |
+| Gqeberha (Port Elizabeth) | city | -33.9619 | 25.6187 |
 | Johannesburg | city | -26.2050 | 28.0497 |
 | Kimberley | city | -28.7383 | 24.7642 |
 | Klerksdorp | city | -26.8625 | 26.6657 |
 | Krugersdorp | city | -26.0956 | 27.7756 |
-| KuGompo City | city | -33.0192 | 27.8999 |
+| KuGompo City (East London) | city | -33.0192 | 27.8999 |
 | Louis Trichardt | city | -23.0383 | 29.9067 |
 | Mahikeng | city | -25.8636 | 25.6586 |
-| Makhanda | city | -33.3071 | 26.5263 |
+| Makhanda (Grahamstown) | city | -33.3071 | 26.5263 |
 | Mbombela | city | -25.4729 | 30.9773 |
 | Mokopane | city | -24.1833 | 29.0167 |
 | Mthatha | city | -31.5896 | 28.7878 |
@@ -53,7 +54,7 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Secunda | city | -26.5161 | 29.2028 |
 | Soweto | city | -26.2228 | 27.8900 |
 | Thaba Nchu | city | -29.1979 | 26.8322 |
-| uMnambithi | city | -28.5580 | 29.7817 |
+| uMnambithi (Ladysmith) | city | -28.5580 | 29.7817 |
 | Upington | city | -28.4563 | 21.2419 |
 | Vereeniging | city | -26.6747 | 27.9261 |
 | Welkom | city | -27.9823 | 26.7380 |
@@ -108,7 +109,7 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Boiketlo | town | -24.7269 | 30.9981 |
 | Bokisi | town | -23.2005 | 30.1013 |
 | Boksburg | town | -26.2125 | 28.2617 |
-| Borwa | town | -29.1962 | 27.0314 |
+| Borwa | town | -29.1962 | 27.0313 |
 | Boshof | town | -28.5386 | 25.2388 |
 | Botha | town | -33.5639 | 19.2583 |
 | Bothashoek | town | -24.6111 | 30.2906 |
@@ -131,7 +132,7 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Burgersdorp | town | -30.9922 | 26.3247 |
 | Burgersfort | town | -24.6736 | 30.3283 |
 | Bushbuckridge | town | -24.8336 | 31.0677 |
-| Cacadu | town | -31.7027 | 27.2335 |
+| Cacadu (Lady Frere) | town | -31.7027 | 27.2335 |
 | Cala | town | -31.5226 | 27.6961 |
 | Caledon | town | -34.2300 | 19.4283 |
 | Calitzdorp | town | -33.5327 | 21.6879 |
@@ -201,7 +202,7 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Eersterivier | town | -34.0000 | 18.7217 |
 | eGobhoza | town | -25.4250 | 31.1833 |
 | eHlau-Hlau | town | -25.3750 | 31.1825 |
-| Ekhephini | town | -30.9683 | 27.5957 |
+| Ekhephini (Barkly East) | town | -30.9683 | 27.5957 |
 | Elandsbaai | town | -32.3108 | 18.3450 |
 | Elandsrand | town | -25.6119 | 27.8103 |
 | Elim | town | -23.1597 | 30.0604 |
@@ -303,7 +304,7 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Hoopstad | town | -27.8342 | 25.9126 |
 | Hopefield | town | -33.0634 | 18.3498 |
 | Hopetown | town | -29.6240 | 24.0830 |
-| Hout Bay | town | -34.0431 | 18.3556 |
+| Hout Bay | town | -34.0431 | 18.3557 |
 | Howick | town | -29.4836 | 30.2242 |
 | Humansdorp | town | -34.0301 | 24.7701 |
 | iBhayi | town | -33.8494 | 25.5465 |
@@ -316,7 +317,7 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Ixopo | town | -30.1535 | 30.0587 |
 | Jacobsdal | town | -29.1292 | 24.7742 |
 | Jagersfontein | town | -29.7606 | 25.4283 |
-| James Calata | town | -31.1251 | 26.8065 |
+| James Calata (Jamestown) | town | -31.1251 | 26.8065 |
 | Jan Kempdorp | town | -27.9207 | 24.8359 |
 | Jansenville | town | -32.9433 | 24.6708 |
 | Jeffreys Bay | town | -34.0511 | 24.9222 |
@@ -336,7 +337,7 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Kanana | town | -24.6636 | 30.8103 |
 | Kanyamazane | town | -25.4720 | 31.1785 |
 | Kanyamazane | town | -25.4646 | 31.1736 |
-| Kariega | town | -33.7679 | 25.3978 |
+| Kariega (Uitenhage) | town | -33.7679 | 25.3978 |
 | Kathu | town | -27.6958 | 23.0500 |
 | Kempton Park | town | -26.0964 | 28.2336 |
 | Kenhardt | town | -29.3493 | 21.1560 |
@@ -344,7 +345,7 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Keurboomstrand | town | -34.0019 | 23.4572 |
 | Kgotsong | town | -27.3760 | 26.6523 |
 | Khayelitsha | town | -34.0406 | 18.6674 |
-| Khowa | town | -31.3346 | 27.8500 |
+| Khowa (Elliot) | town | -31.3346 | 27.8500 |
 | Khuma | town | -26.8507 | 26.8670 |
 | Khutsong | town | -24.6167 | 30.7614 |
 | Kitty | town | -28.1292 | 26.8297 |
@@ -362,6 +363,7 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Komga | town | -32.5794 | 27.8933 |
 | Kosmos | town | -25.7394 | 27.8509 |
 | Koster | town | -25.8594 | 26.8972 |
+| Kotzesrus | town | -30.9630 | 17.8342 |
 | Kraaifontein | town | -33.8478 | 18.7161 |
 | Kraalhoek | town | -24.9179 | 27.0782 |
 | Kriel | town | -26.2589 | 29.2628 |
@@ -370,16 +372,16 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Kurland | town | -30.9500 | 23.4958 |
 | Kuruman | town | -27.4602 | 23.4348 |
 | Kutlwanong | town | -27.8606 | 26.7647 |
-| Kwa Noheleni | town | -31.8651 | 24.5537 |
+| Kwa Noheleni (Nieu-Bethesda) | town | -31.8651 | 24.5537 |
 | KwaBhaca (Mount Frere) | town | -30.9003 | 28.9933 |
-| KwaDukuza | town | -29.3384 | 31.2881 |
+| KwaDukuza (Stanger) | town | -29.3384 | 31.2881 |
 | Kwaggasvlakte | town | -24.5375 | 27.4578 |
 | KwaMakhutha | town | -30.0308 | 30.8611 |
-| KwaMaqoma | town | -32.7783 | 26.6306 |
+| KwaMaqoma (Fort Beaufort) | town | -32.7783 | 26.6306 |
 | KwaMashu | town | -29.7414 | 30.9622 |
 | KwaMhlanga | town | -25.4262 | 28.7045 |
 | KwaNobuhle | town | -33.8080 | 25.3945 |
-| KwaNojoli | town | -32.7179 | 25.5876 |
+| KwaNojoli (Somerset East) | town | -32.7179 | 25.5876 |
 | Laaste Hoop | town | -23.9827 | 29.6627 |
 | Ladismith | town | -33.4922 | 21.2667 |
 | Lady Grey | town | -30.7119 | 27.2156 |
@@ -434,7 +436,7 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Malalane | town | -25.4944 | 31.5094 |
 | Malamulele | town | -23.0037 | 30.6985 |
 | Malamulele | town | -23.0027 | 30.6947 |
-| Maletswai | town | -30.6942 | 26.7097 |
+| Maletswai (Aliwal North) | town | -30.6942 | 26.7097 |
 | Malmesbury | town | -33.4603 | 18.7236 |
 | Maluti | town | -30.2626 | 28.7919 |
 | Mamelodi | town | -25.7158 | 28.3808 |
@@ -506,7 +508,7 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Monywaneng | town | -23.6242 | 29.2486 |
 | Mooinooi | town | -25.7469 | 27.5564 |
 | Mooirivier | town | -29.2078 | 29.9947 |
-| Mookgophong | town | -24.5144 | 28.7163 |
+| Mookgophong (Naboomspruit) | town | -24.5144 | 28.7163 |
 | Moorreesburg | town | -33.1553 | 18.6564 |
 | Mopyane | town | -24.9478 | 27.0709 |
 | Moremela Village | town | -24.6617 | 30.7986 |
@@ -546,12 +548,12 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Nongoma | town | -27.9107 | 31.6480 |
 | Northam | town | -24.9575 | 27.2656 |
 | Noupoort | town | -31.1800 | 24.9516 |
-| Nqanqarhu | town | -31.0662 | 28.3462 |
+| Nqanqarhu (Maclear) | town | -31.0662 | 28.3462 |
 | Nqutu | town | -28.2167 | 30.6733 |
-| Nqweba | town | -33.3941 | 25.4440 |
-| Ntabozuko | town | -32.8851 | 27.5814 |
+| Nqweba (Kirkwood) | town | -33.3941 | 25.4440 |
+| Ntabozuko (Berlin) | town | -32.8851 | 27.5814 |
 | Ntsimekweni | town | -30.6068 | 27.1958 |
-| Nxuba | town | -32.1644 | 25.6208 |
+| Nxuba (Cradock) | town | -32.1644 | 25.6208 |
 | Odendaalsrus | town | -27.8742 | 26.6853 |
 | Olympus | town | -23.6294 | 29.0753 |
 | Op die Berg | town | -33.0197 | 19.3108 |
@@ -602,7 +604,7 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Prieska | town | -29.6663 | 22.7444 |
 | Prince Albert | town | -33.2226 | 22.0303 |
 | Pudimoe | town | -27.4116 | 24.7205 |
-| Qonce | town | -32.8802 | 27.3938 |
+| Qonce (King William's Town) | town | -32.8802 | 27.3938 |
 | Queensburgh | town | -29.8639 | 30.9147 |
 | Ramakgaphola | town | -23.7475 | 29.2342 |
 | Ramalapa | town | -23.7158 | 29.0483 |
@@ -626,7 +628,7 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Riverplaats | town | -23.2224 | 30.0614 |
 | Riversdale | town | -34.0949 | 21.2615 |
 | Riviersonderend | town | -34.1503 | 19.9144 |
-| Robert Sobukwe Town | town | -32.2492 | 24.5348 |
+| Robert Sobukwe Town (Graaff-Reinet) | town | -32.2492 | 24.5348 |
 | Robertson | town | -33.8036 | 19.8816 |
 | Rosebank | town | -26.1429 | 28.0398 |
 | Rouxville | town | -30.4184 | 26.8372 |
@@ -707,7 +709,7 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Tierkloof | town | -32.9094 | 17.9831 |
 | Tlaseng | town | -25.4730 | 27.3494 |
 | Tlhowe | town | -25.1153 | 27.9114 |
-| Tlokoeng | town | -30.6912 | 28.5061 |
+| Tlokoeng (Mount Fletcher) | town | -30.6912 | 28.5061 |
 | Tolofiyeni | town | -32.8661 | 27.3314 |
 | Tonga | town | -25.6896 | 31.7867 |
 | Touws River | town | -33.3378 | 20.0336 |
@@ -779,7 +781,7 @@ The cities and towns this repository names — **38 cities**, **732 towns** and 
 | Wolmaransstad | town | -27.2005 | 25.9799 |
 | Wolwefontein | town | -33.2942 | 24.8269 |
 | Worcester | town | -33.6462 | 19.4459 |
-| Xamdeboo | town | -32.4767 | 24.0658 |
+| Xamdeboo (Aberdeen) | town | -32.4767 | 24.0658 |
 | Xigalo | town | -22.9369 | 30.7204 |
 | Yzerfontein | town | -33.3461 | 18.1602 |
 | Zastron | town | -30.3012 | 27.0846 |
